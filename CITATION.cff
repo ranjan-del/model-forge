@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Model Forge, please cite it using the metadata in this file."
+title: "Model Forge"
+type: software
+authors:
+  - name: "Model Forge contributors"
+repository-code: "https://github.com/ranjan-del/model-forge"
+abstract: "A controlled and reproducible language model experimentation laboratory for studying how architecture, data, tokenisation and training decisions affect the quality and efficiency of small, multilingual language models."
+keywords:
+  - language-models
+  - transformer
+  - pytorch
+  - pretraining
+  - fine-tuning
+  - multilingual
+  - reproducibility
